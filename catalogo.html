@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - Trewii Kids</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-custom">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold" href="#">🎈 Trewii Kids</a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link text-white" href="index.html">Início</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="catalogo.html">Catálogo</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="sobre.html">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="contato.html">Contato</a></li>
+                </ul>
+
+                <div class="d-flex gap-2 align-items-center">
+                    <input class="form-control" placeholder="Buscar brinquedos...">
+                    <button class="btn btn-light">🔍</button>
+                    <button class="btn btn-outline-light">🛒</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CONTEÚDO -->
+    <section class="container py-5 main-content">
+
+        <div class="mb-4">
+            <h2 class="fw-bold">🧸 Catálogo de Produtos</h2>
+            <p class="text-muted">Encontre os melhores brinquedos para todas as idades</p>
+        </div>
+
+        <div class="row">
+
+            <!-- FILTRO -->
+            <div class="col-md-3 filtro">
+                <h5>Filtros</h5>
+                <ul>
+                    <li><input type="checkbox"> Educativo</li>
+                    <li><input type="checkbox"> Criativo</li>
+                    <li><input type="checkbox"> Eletrônico</li>
+                </ul>
+            </div>
+
+            <!-- PRODUTOS -->
+            <div class="col-md-9">
+                <div class="row g-4">
+
+                    <!-- CARD -->
+                    <div class="col-lg-4 col-md-6 col-6">
+                        <div class="card h-100">
+                            <img src="img/Infantil-1.jpg">
+                            <div class="card-body d-flex flex-column">
+                                <h6>Brinquedo Educativo</h6>
+                                <span class="price">R$ 220,30</span>
+                                <button class="btn btn-success mt-auto">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FIM DO CARD -->
+
+                     <!-- CARD -->
+                    <div class="col-lg-4 col-md-6 col-6">
+                        <div class="card h-100">
+                            <img src="img/jogo-eletronico-genius-estrela-23884.png">
+                            <div class="card-body d-flex flex-column">
+                                <h6>Brinquedo Criativo</h6>
+                                <span class="price">R$ 166,60</span>
+                                <button class="btn btn-success mt-auto">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FIM DO CARD -->
+
+                     <!-- CARD -->
+                    <div class="col-lg-4 col-md-6 col-6">
+                        <div class="card h-100">
+                            <img src="img/carrinho_controle_remoto_7_funcoes_hot_race_vermelho_e_preto_16864_1_44be39b430808c5d5c56ecffec3d9b58.webp">
+                            <div class="card-body d-flex flex-column">
+                                <h6>Brinquedo Eletrônico</h6>
+                                <span class="price">R$ 123,60</span>
+                                <button class="btn btn-success mt-auto">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FIM DO CARD -->
+
+                    <!-- CARD -->
+                    <div class="col-lg-4 col-md-6 col-6">
+                        <div class="card h-100">
+                            <img src="img/Bobbie-Goods.webp">
+                            <div class="card-body d-flex flex-column">
+                                <h6>Brinquedo Criativo</h6>
+                                <span class="price">R$ 99,90</span>
+                                <button class="btn btn-success mt-auto">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FIM DO CARD -->
+
+                    <!-- CARD -->
+                    <div class="col-lg-4 col-md-6 col-6">
+                        <div class="card h-100">
+                            <img src="img/Nerf-Minigun.webp">
+                            <div class="card-body d-flex flex-column">
+                                <h6>Brinquedo Eletrônico</h6>
+                                <span class="price">R$ 199,90</span>
+                                <button class="btn btn-success mt-auto">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FIM DO CARD -->
+
+                    <!-- CARD -->
+                    <div class="col-lg-4 col-md-6 col-6">
+                        <div class="card h-100">
+                            <img src="img/Bola.jpg">
+                            <div class="card-body d-flex flex-column">
+                                <h6>Brinquedo Educativo</h6>
+                                <span class="price">R$ 149,80</span>
+                                <button class="btn btn-success mt-auto">Comprar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FIM DO CARD -->
+
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row gy-4">
+
+                <!-- Logo + descrição -->
+                <div class="col-md-3">
+                    <div class="footer-brand">
+                        <h5>🎈 Trewii Kids</h5>
+                        <p>
+                            A melhor loja de brinquedos para deixar a infância ainda mais divertida e educativa!
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Links -->
+                <div class="col-md-3">
+                    <h6 class="footer-title">Links Rápidos</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Início</a></li>
+                        <li><a href="#">Catálogo</a></li>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Contato</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contato -->
+                <div class="col-md-3">
+                    <h6 class="footer-title">Contato</h6>
+                    <ul class="footer-links">
+                        <li>📞 (11) 1234-5678</li>
+                        <li>✉ contato@trewii.com</li>
+                        <li>📍 São Paulo, SP</li>
+                    </ul>
+                </div>
+
+                <!-- Redes -->
+                <div class="col-md-3">
+                    <h6 class="footer-title">Redes Sociais</h6>
+                    <div class="social-icons">
+                        <a href="#">f</a>
+                        <a href="#">📷</a>
+                        <a href="#">🐦</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Linha -->
+            <hr class="footer-divider">
+
+            <!-- Copyright -->
+            <div class="text-center footer-copy">
+                © 2026 Trewii Kids. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
